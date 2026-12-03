@@ -1,0 +1,2 @@
+/* Shared control styles remain in index.html during the incremental migration. */
+#react-canvas-tools { display: contents; }
